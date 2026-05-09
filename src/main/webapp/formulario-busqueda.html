@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Búsqueda GET</title>
+    <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<header>
+    <h1>Formulario HTML con método GET</h1>
+    <p>Este formulario envía el ID al Servlet ClienteServlet usando GET.</p>
+</header>
+<main>
+    <section class="card">
+        <form action="clientes" method="get">
+            <input type="hidden" name="accion" value="buscar">
+            <div>
+                <label for="id">ID del cliente</label>
+                <input type="number" id="id" name="id" min="1" required>
+            </div>
+            <div class="actions">
+                <button type="submit">Buscar cliente</button>
+                <a class="secondary" href="index.jsp">Volver</a>
+            </div>
+        </form>
+    </section>
+</main>
+</body>
+</html>
